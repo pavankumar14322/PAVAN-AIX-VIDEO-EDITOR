@@ -175,6 +175,12 @@ jobs:
                   }
               }
           }
+          
+          cat > gradle.properties <<'EOF'
+          android.useAndroidX=true
+          org.gradle.jvmargs=-Xmx2g -Dfile.encoding=UTF-8
+          EOF
+
           EOF
 
       - name: Build APK
